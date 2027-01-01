@@ -28,47 +28,79 @@
 .footer{padding:34px 0 50px;display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;border-top:1px solid var(--line);font-size:13px;color:var(--muted)}.footer a{text-decoration:none;margin-right:16px}
 @media(max-width:900px){.navlink{display:none}.hero,.grid2,.grid3,.grid4{grid-template-columns:1fr}.hero{padding-top:56px}.form{grid-template-columns:1fr}.field,.field.full,.submit,.fine{grid-column:1}.erow{grid-template-columns:1fr}}
 @media(max-width:420px){.nav{gap:12px}.navcta{text-align:center}.example-head{gap:8px}}
+
+/* Homepage offer: retain the existing design system and responsive grid. */
+.hero h1 em{font-style:normal;color:var(--green)}.hero .eyebrow{letter-spacing:.1em}.hero .price{margin-top:12px}.hero .actions .btn,.pilot-price .btn{min-height:48px}
+.example-head{display:block}.example-head h2{font-size:22px;letter-spacing:-.03em;line-height:1.15;margin:0 0 5px}.example-head small{font-size:13px}
+.decision-row{grid-template-columns:104px minmax(0,1fr);align-items:start;gap:12px}.decision-row .status{font-size:12px;letter-spacing:0;border-radius:6px;padding:5px 8px;line-height:1.3;text-align:center;background:#28463d;color:#e6f2ed}.decision-row .pursue{background:var(--signal);color:var(--ink)}.decision-row .check{background:var(--amber2);color:var(--amber)}.decision-row b{font-weight:500;line-height:1.5}.example-foot{font-size:12px;line-height:1.5;margin:2px 0 0}
+.pilot-layout{grid-template-columns:1.25fr .75fr;align-items:center;gap:36px}.pilot-price{background:var(--soft);border:1px solid var(--line);border-radius:16px;padding:24px}.pilot-price h3{margin:0 0 12px;font-size:16px}.pilot-price strong{font-size:46px;line-height:1;letter-spacing:-.04em}.pilot-price small{font-size:14px;color:var(--muted)}.pilot-price p{margin:14px 0;font-size:14px;color:var(--muted)}.pilot-list{padding-left:20px;margin:18px 0 0;color:var(--muted)}.pilot-list li{padding-left:3px;margin:8px 0}.tile .num{margin-bottom:8px}.tile h3{font-size:19px}.notbox p{margin-bottom:0}.contact-link{overflow-wrap:anywhere}
+a:focus-visible{outline:2px solid var(--green);outline-offset:4px}
+@media(max-width:900px){.pilot-layout{grid-template-columns:1fr;gap:20px}.hero{gap:32px}.section{padding:52px 0}}
+@media(max-width:420px){.hero .actions .btn,.pilot-price .btn{width:100%}.decision-row{grid-template-columns:minmax(0,1fr);gap:8px}.decision-row .status{justify-self:start}.navcta{line-height:1.3}.hero h1{font-size:clamp(34px,10vw,42px)}.hero p{font-size:18px}.pilot-price{padding:20px}}
 </style>
 </head>
 <body>
 <header class="wrap nav">
 <a class="brand" href="/">Supply<span>Radar</span></a>
-<a class="navlink" href="#what">What you receive</a>
-<a class="navlink" href="#pilot">Founding pilot</a>
-<a class="navlink" href="#how">How it starts</a>
+<a class="navlink" href="#what">What you get</a>
+<a class="navlink" href="#pilot">Try it for £49</a>
+<a class="navlink" href="#how">How it works</a>
 <a class="navcta" href="mailto:hello@supplyradar.co.uk?subject=Sample%20brief">Ask for a sample brief</a>
 </header>
 <main>
 <section class="wrap hero">
 <div>
-<h1>Decide which public contracts are worth bidding for</h1>
-<p>SupplyRadar reviews UK public tenders for sports facility contractors, equipment suppliers and education suppliers. You receive short, tailored briefs that explain which opportunities to pursue, which need clarification and which to skip, with links to the official notices.</p>
+<div class="eyebrow">UK public contract intelligence</div>
+<h1>Find contracts <em>worth your time.</em></h1>
+<p>Not every tender is right for your business. SupplyRadar helps sports facility contractors, equipment suppliers and education suppliers find UK public contracts that fit, with clear, tailored advice on which to pursue and which to skip.</p>
 <div class="actions"><a class="btn primary" href="mailto:hello@supplyradar.co.uk?subject=Sample%20brief">Ask for a sample brief</a></div>
+<div class="price">Try the founding pilot for <b>£49 for 30 days.</b> No automatic renewal.</div>
 </div>
-<div class="example" id="what" aria-labelledby="receive-heading">
-<div class="example-head"><h2 id="receive-heading" style="font-size:20px;margin:0">What you receive</h2></div>
-<div class="erow"><b style="grid-column:1/-1">Each brief covers the buyer, contract value and whether VAT is included, deadlines, eligibility and delivery requirements, and scoring.</b></div>
-<div class="erow"><b style="grid-column:1/-1">It flags anything the published notice does not say and suggests questions to ask the buyer.</b></div>
-<div class="erow"><b style="grid-column:1/-1">If a contract is a poor fit, we tell you why.</b></div>
+<div class="example" aria-labelledby="receive-heading">
+<div class="example-head"><h2 id="receive-heading">Know where to start.</h2><small>Every brief helps you make a clearer decision.</small></div>
+<div class="erow decision-row"><span class="status pursue">Pursue</span><b>A tender that looks like a good fit for your business. Find out why and what to check next.</b></div>
+<div class="erow decision-row"><span class="status check">Clarify</span><b>Something important is missing or unclear. Know which questions to ask the buyer.</b></div>
+<div class="erow decision-row"><span class="status">Skip</span><b>Not the right contract for you? We explain why so you can focus elsewhere.</b></div>
+<div class="example-foot">This is how we present our recommendations, not a live tender.</div>
 </div>
 </section>
-<section class="section white" id="pilot"><div class="wrap">
-<h2>Founding pilot: £49 for 30 days</h2>
-<p class="lead" style="margin-bottom:0">The founding pilot includes a short bid or no-bid brief on one live tender and tailored weekly intelligence for 30 days. It ends after 30 days unless you choose to continue.</p>
+<section class="section white" id="what"><div class="wrap">
+<h2>The important details, without the guesswork.</h2>
+<p class="lead">Whether you're new to public tenders or an experienced bidder, we'll make it easier to decide what deserves your attention.</p>
+<div class="grid3">
+<div class="tile"><h3>Is it worth a look?</h3><p>Who the buyer is, how much the contract is worth, whether VAT is included and when you need to respond.</p></div>
+<div class="tile"><h3>Is it a good fit?</h3><p>Eligibility, delivery requirements and how bids are scored, so you can check what the buyer is looking for.</p></div>
+<div class="tile"><h3>What's next?</h3><p>Missing information, suggested questions for the buyer and a link to the official notice. We'll explain if the opportunity is a poor fit.</p></div>
+</div>
 </div></section>
-<section class="section" id="how"><div class="wrap">
-<h2>How it starts</h2>
+<section class="section" id="pilot"><div class="wrap grid2 pilot-layout">
+<div>
+<div class="eyebrow">Founding customer pilot</div>
+<h2>Try SupplyRadar for 30 days.</h2>
+<p class="lead" style="margin-bottom:0">Start with one live tender and get weekly updates tailored to what your business actually does.</p>
+<ul class="pilot-list"><li>One short bid or no-bid brief on a live tender</li><li>Tailored weekly intelligence for 30 days</li><li>No automatic renewal. Continue only if you choose.</li></ul>
+</div>
+<div class="pilot-price">
+<h3>Founding pilot</h3>
+<strong>£49</strong> <small>/ 30 days</small>
+<p>Ask for a sample before deciding whether to go ahead.</p>
+<a class="btn primary" href="mailto:hello@supplyradar.co.uk?subject=Sample%20brief">Ask for a sample brief</a>
+</div>
+</div></section>
+<section class="section white" id="how"><div class="wrap">
+<h2>Getting started is simple.</h2>
 <ol class="grid3" style="list-style:none;padding:0;margin:0">
-<li class="tile"><div class="num">1</div><p>Email us with your services, the regions you cover and the types of contract you want.</p></li>
-<li class="tile"><div class="num">2</div><p>We'll send a sample brief and confirm whether the pilot suits your business.</p></li>
-<li class="tile"><div class="num">3</div><p>If you decide to go ahead, we'll agree the terms and payment arrangements by email.</p></li>
+<li class="tile"><div class="num">1</div><h3>Tell us about your business</h3><p>Email us with your services, the regions you cover and the types of contracts you're interested in.</p></li>
+<li class="tile"><div class="num">2</div><h3>See a sample</h3><p>We'll send you a sample brief and confirm whether the pilot suits your business.</p></li>
+<li class="tile"><div class="num">3</div><h3>Decide if it's for you</h3><p>If you'd like to go ahead, we'll agree the terms and payment arrangements by email.</p></li>
 </ol>
-<div class="notbox" style="margin-top:26px" id="limits"><h3>What SupplyRadar does not do</h3><p>We help you choose contracts. We don't write or submit bids, and we can't guarantee that a bid will succeed. Always check the official notice and tender documents before submitting.</p></div>
+<div class="notbox" style="margin-top:26px" id="limits"><h3>You stay in control</h3><p>We help you choose contracts, but we don't write or submit bids or guarantee success. Always check the official notice and tender documents before submitting.</p></div>
 </div></section>
 <section class="section brief" id="contact"><div class="wrap">
-<h2>Contact</h2>
-<p class="lead" style="margin-bottom:0">Toby Sumerfield, SupplyRadar, <a href="mailto:hello@supplyradar.co.uk">hello@supplyradar.co.uk</a></p>
-<div class="actions" style="margin-top:24px"><a class="btn" style="background:var(--white);color:var(--ink)" href="mailto:hello@supplyradar.co.uk?subject=Sample%20brief">Ask for a sample brief</a></div>
+<h2>Let's find a good fit for your business.</h2>
+<p class="lead" style="margin-bottom:8px">Tell us what you do and we'll send you a sample brief.</p>
+<div class="actions" style="margin:22px 0 24px"><a class="btn" style="background:var(--white);color:var(--ink)" href="mailto:hello@supplyradar.co.uk?subject=Sample%20brief">Ask for a sample brief</a></div>
+<p class="lead contact-link" style="font-size:15px;margin-bottom:0">Toby Sumerfield, SupplyRadar · <a href="mailto:hello@supplyradar.co.uk">hello@supplyradar.co.uk</a></p>
 </div></section>
 </main>
 <footer class="wrap footer">
